@@ -1,0 +1,3 @@
+[submodule "justrepo"]
+	path = justrepo
+	url = https://github.com/vikasgirigoswami/justrepo.git
